@@ -1,0 +1,18 @@
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Bizonyítvány neve</th>
+    <th>Azonosító</th>
+    <th>Dátum</th>
+    <th>Gomb</th>
+  </tr>
+  @for (bizonyitvany of bizonyitvanyok(); track bizonyitvany.id){
+    <tr>
+      <td>{{bizonyitvany.id}}</td>
+      <td>{{bizonyitvany.certificate_name}}</td>
+      <td>{{bizonyitvany.serial_number}}</td>
+      <td>{{bizonyitvany.issued_at}}</td>
+      <td><button (click)="deleteBizonyitvany(bizonyitvany.id)">Törlés</button></td>
+    </tr>
+  }
+</table>

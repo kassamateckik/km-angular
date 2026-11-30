@@ -1,0 +1,12 @@
+<form>
+    <label for="certificate_name">Név:</label>
+    <input type="text" name="certificate_name" id="certificate_name" [(ngModel)]="certificate_name">
+    <br>
+    <label for="serial_number">Azonosító:</label>
+    <input type="number" name="serial_number" id="serial_number" [(ngModel)]="serial_number">
+    <br>
+    <label for="issued_at">Dátum:</label>
+    <input type="date" name="issued_at" id="issued_at" [(ngModel)]="issued_at">
+    <br>
+    <input type="submit" value="Beszúrás" (click)="beszur()">
+</form>
