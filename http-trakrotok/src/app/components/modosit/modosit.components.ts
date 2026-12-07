@@ -10,7 +10,7 @@ import { Router } from '@angular/router';
   templateUrl: './modosit.components.html',
 })
 export class ModositComponents {
-  // @Input() id = 
+  const id = this.route.snapshot.paramMap.get('id');
 
   protected readonly traktorService = inject(TractorService);
   protected readonly router = inject(Router);
