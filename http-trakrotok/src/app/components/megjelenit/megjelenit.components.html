@@ -1,0 +1,12 @@
+<table>
+    @for (traktor of traktorok(); track traktor.id){
+        <tr>
+            <td>{{traktor.id}}</td>
+            <td>{{traktor.vin}}</td>
+            <td>{{traktor.model}}</td>
+            <td>{{traktor.purchase_date}}</td>
+            <td><input type="button" value="Törlés" (click)="traktorTorles(traktor.id)"/></td>
+            <td><input type="button" value="Módosít" (click)="traktorModosit(traktor.id)"></td>
+        </tr>
+    }
+</table>

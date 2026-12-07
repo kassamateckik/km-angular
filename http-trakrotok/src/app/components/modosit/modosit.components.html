@@ -1,0 +1,12 @@
+<form action="">
+    <label for="alvazszam">Alvázszám:</label>
+    <input type="text" name="alvazszam" id="alvazszam" [(ngModel)]="alvazszam">
+    <br>
+    <label for="model">Model:</label>
+    <input type="text" name="model" id="model" [(ngModel)]="model">
+    <br>
+    <label for="datum">Vásárlás dátuma:</label>
+    <input type="date" name="datum" id="datum" [(ngModel)]="datum">
+    <br>
+    <input type="button" (click)="beszurTraktor()" value="Feltöltés">
+</form>
